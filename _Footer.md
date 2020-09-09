@@ -1,1 +1,1 @@
-あ
+Copyright by ぱんじすた
